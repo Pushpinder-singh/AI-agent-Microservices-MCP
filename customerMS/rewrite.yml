@@ -1,0 +1,7 @@
+---
+type: specs.openrewrite.org/v1beta/recipe
+name: com.cargo.UpgradeToJava25
+displayName: Upgrade customerMS to Java 25
+description: Migrates the customerMS service from Java 21 to Java 25.
+recipeList:
+  - org.openrewrite.java.migrate.UpgradeToJava25
